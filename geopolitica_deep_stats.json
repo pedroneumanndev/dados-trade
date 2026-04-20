@@ -1,0 +1,204 @@
+{
+  "total_rows": 760213,
+  "total_markets": 233,
+  "resolved_markets": 207,
+  "yes_won": 133,
+  "no_won": 74,
+  "open_markets": 26,
+  "buckets_count": {
+    "0.40-0.60": 19624,
+    "0.60-0.70": 15466,
+    "0.30-0.40": 12973,
+    "0.00-0.10": 121796,
+    "0.90-1.00": 230279,
+    "0.10-0.20": 22437,
+    "0.80-0.90": 25993,
+    "0.20-0.30": 16569,
+    "0.70-0.80": 18754
+  },
+  "buckets_vol": {
+    "0.40-0.60": 2435524.0,
+    "0.60-0.70": 2742383.0,
+    "0.30-0.40": 1502622.0,
+    "0.00-0.10": 2936936.0,
+    "0.90-1.00": 156815235.0,
+    "0.10-0.20": 1292888.0,
+    "0.80-0.90": 6028558.0,
+    "0.20-0.30": 1275911.0,
+    "0.70-0.80": 3580393.0
+  },
+  "n_trades_per_market_mean": 3262.7,
+  "n_trades_per_market_median": 3500,
+  "n_trades_per_market_max": 3500,
+  "wallets_per_market_mean": 1064.0,
+  "wallets_per_market_max": 2318,
+  "unique_wallets_total": 142564,
+  "top_10_wallets_by_vol": [
+    {
+      "wallet": "0xd99f3bec8e060ada0aef0c4057695dd5bc22fcdc",
+      "vol_usd": 6611324.0
+    },
+    {
+      "wallet": "0xadc2efbf97ce7b25f7a638aabdba196c657cd1c9",
+      "vol_usd": 4389707.0
+    },
+    {
+      "wallet": "0x89e75fd541c6cb6549f13e98c78b971c8f3e50e9",
+      "vol_usd": 4086593.0
+    },
+    {
+      "wallet": "0x511653479dbf3a4557d8a2359595d429b90dc5b8",
+      "vol_usd": 3946532.0
+    },
+    {
+      "wallet": "0x45b39e1f71e47fd4afe4b988ffad690b644735bc",
+      "vol_usd": 3649053.0
+    },
+    {
+      "wallet": "0xa9e8faf20424f3efbf12abaea0e7069d7546c443",
+      "vol_usd": 3002195.0
+    },
+    {
+      "wallet": "0xa67197f4bc73c3a9e5b0f3cc08ca3779d5a17716",
+      "vol_usd": 3000777.0
+    },
+    {
+      "wallet": "0x0f66c5891da180d4620a1838d408e9774b16a9d0",
+      "vol_usd": 2670232.0
+    },
+    {
+      "wallet": "0x2785e7022dc20757108204b13c08cea8613b70ae",
+      "vol_usd": 2669315.0
+    },
+    {
+      "wallet": "0xf1229f95edb566fa771f442469d18178106f6ea7",
+      "vol_usd": 2458027.0
+    }
+  ],
+  "theme_agg": {
+    "leader": {
+      "markets": 13,
+      "resolved": 11,
+      "yes_won": 6,
+      "no_won": 5,
+      "vol_yes": 6965068.0,
+      "vol_no": 15136648.0
+    },
+    "outro": {
+      "markets": 50,
+      "resolved": 36,
+      "yes_won": 19,
+      "no_won": 17,
+      "vol_yes": 13128743.0,
+      "vol_no": 18965048.0
+    },
+    "doom": {
+      "markets": 149,
+      "resolved": 142,
+      "yes_won": 97,
+      "no_won": 45,
+      "vol_yes": 17286978.0,
+      "vol_no": 88378765.0
+    },
+    "peace": {
+      "markets": 21,
+      "resolved": 18,
+      "yes_won": 11,
+      "no_won": 7,
+      "vol_yes": 14796964.0,
+      "vol_no": 3952236.0
+    }
+  },
+  "asymmetric_top15": [
+    {
+      "title": "Netanyahu out by March 31?",
+      "won": "YES",
+      "vol_yes": 7089.0,
+      "vol_no": 12485625.0
+    },
+    {
+      "title": "US forces enter Iran by March 31?",
+      "won": "YES",
+      "vol_yes": 10142.0,
+      "vol_no": 8943853.0
+    },
+    {
+      "title": "US x Iran ceasefire by April 7?",
+      "won": "NO",
+      "vol_yes": 7815884.0,
+      "vol_no": 62388.0
+    },
+    {
+      "title": "US forces enter Iran by April 30?",
+      "won": "NO",
+      "vol_yes": 4600612.0,
+      "vol_no": 94740.0
+    },
+    {
+      "title": "US strikes Iran by February 23, 2026?",
+      "won": "YES",
+      "vol_yes": 38995.0,
+      "vol_no": 4265843.0
+    },
+    {
+      "title": "Khamenei out as Supreme Leader of Iran by February 28?",
+      "won": "NO",
+      "vol_yes": 3613069.0,
+      "vol_no": 31290.0
+    },
+    {
+      "title": "Will the Iranian regime fall by March 31?",
+      "won": "YES",
+      "vol_yes": 5673.0,
+      "vol_no": 3472785.0
+    },
+    {
+      "title": "US strikes Iran by February 21, 2026?",
+      "won": "YES",
+      "vol_yes": 36577.0,
+      "vol_no": 2090057.0
+    },
+    {
+      "title": "US strikes Iran by February 26, 2026?",
+      "won": "YES",
+      "vol_yes": 44995.0,
+      "vol_no": 2080147.0
+    },
+    {
+      "title": "US strikes Iran by February 20, 2026?",
+      "won": "YES",
+      "vol_yes": 27037.0,
+      "vol_no": 2055570.0
+    },
+    {
+      "title": "US strikes Iran by February 15, 2026?",
+      "won": "YES",
+      "vol_yes": 13703.0,
+      "vol_no": 1913276.0
+    },
+    {
+      "title": "US strikes Iran by February 22, 2026?",
+      "won": "YES",
+      "vol_yes": 30444.0,
+      "vol_no": 1818574.0
+    },
+    {
+      "title": "US strikes Iran by February 13, 2026?",
+      "won": "YES",
+      "vol_yes": 19984.0,
+      "vol_no": 1779982.0
+    },
+    {
+      "title": "US strikes Iran by February 14, 2026?",
+      "won": "YES",
+      "vol_yes": 12833.0,
+      "vol_no": 1779567.0
+    },
+    {
+      "title": "US strikes Iran by February 25, 2026?",
+      "won": "YES",
+      "vol_yes": 15990.0,
+      "vol_no": 1758844.0
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "purple_lamp_tree": {
+    "buckets_count": {
+      "0.10-0.20": 345,
+      "0.30-0.40": 340,
+      "0.20-0.30": 319,
+      "0.70-0.80": 257,
+      "0.40-0.60": 1029,
+      "0.90-1.00": 567,
+      "0.00-0.10": 234,
+      "0.80-0.90": 184,
+      "0.60-0.70": 225
+    },
+    "buckets_vol": {
+      "0.10-0.20": 1893.0,
+      "0.30-0.40": 5915.0,
+      "0.20-0.30": 3397.0,
+      "0.70-0.80": 9705.0,
+      "0.40-0.60": 29819.0,
+      "0.90-1.00": 34681.0,
+      "0.00-0.10": 491.0,
+      "0.80-0.90": 8544.0,
+      "0.60-0.70": 7377.0
+    },
+    "buckets_avg_size": {
+      "0.10-0.20": 5.5,
+      "0.30-0.40": 17.4,
+      "0.20-0.30": 10.6,
+      "0.70-0.80": 37.8,
+      "0.40-0.60": 29.0,
+      "0.90-1.00": 61.2,
+      "0.00-0.10": 2.1,
+      "0.80-0.90": 46.4,
+      "0.60-0.70": 32.8
+    },
+    "by_asset": {
+      "BTC": 1526,
+      "ETH": 944,
+      "XRP": 549,
+      "SOL": 481
+    },
+    "by_asset_vol": {
+      "BTC": 69465.0,
+      "ETH": 17158.0,
+      "XRP": 7278.0,
+      "SOL": 7920.0
+    },
+    "by_window": {
+      "15min": 1004,
+      "1h_or_longer": 1293,
+      "5min": 799,
+      "daily_or_longer": 404
+    },
+    "outcome_split": {
+      "0": 1604,
+      "1": 1896
+    },
+    "n_markets": 1063,
+    "trades_per_market_avg": 3.29,
+    "trades_per_market_max": 45,
+    "simultaneous_pairs_lt60s": 280,
+    "hour_dist": {
+      "0": 110,
+      "1": 127,
+      "2": 153,
+      "3": 219,
+      "4": 190,
+      "5": 120,
+      "6": 65,
+      "7": 96,
+      "8": 192,
+      "9": 143,
+      "10": 85,
+      "11": 82,
+      "12": 109,
+      "13": 162,
+      "14": 124,
+      "15": 164,
+      "16": 150,
+      "17": 209,
+      "18": 218,
+      "19": 148,
+      "20": 162,
+      "21": 140,
+      "22": 190,
+      "23": 142
+    }
+  },
+  "wegotit2green": {
+    "n_events": 139,
+    "thresholds_per_event_avg": 2.52,
+    "thresholds_per_event_max": 8,
+    "events_with_3plus_thresholds": 62,
+    "buy_yes_count": 700,
+    "buy_no_count": 558,
+    "buy_yes_price_avg": 0.393,
+    "buy_no_price_avg": 0.774,
+    "buy_yes_price_median": 0.321,
+    "buy_no_price_median": 0.841,
+    "top_cities": {
+      "London": 731,
+      "New York City": 176,
+      "Ankara": 84,
+      "Seoul": 83,
+      "Dallas": 65,
+      "Shenzhen": 35,
+      "Atlanta": 16,
+      "Paris": 13
+    },
+    "buckets_count": {
+      "0.70-0.80": 172,
+      "0.80-0.90": 148,
+      "0.60-0.70": 96,
+      "0.20-0.30": 110,
+      "0.40-0.60": 166,
+      "0.90-1.00": 238,
+      "0.10-0.20": 144,
+      "0.30-0.40": 77,
+      "0.00-0.10": 107
+    },
+    "top_events_by_vol": {
+      "highest-temperature-in-london-on-march-5-2026": 4214.0,
+      "highest-temperature-in-atlanta-on-march-28-2026": 3996.0,
+      "highest-temperature-in-dallas-on-march-28-2026": 3422.0,
+      "highest-temperature-in-london-on-march-23-2026": 3346.0,
+      "highest-temperature-in-london-on-march-21-2026": 3190.0,
+      "highest-temperature-in-london-on-march-9-2026": 2535.0,
+      "highest-temperature-in-nyc-on-february-23-2026": 2437.0,
+      "highest-temperature-in-london-on-april-3-2026": 2412.0
+    }
+  },
+  "ares_link": {
+    "buckets_count": {
+      "0.70-0.80": 14,
+      "0.40-0.60": 45,
+      "0.00-0.10": 12,
+      "0.30-0.40": 10,
+      "0.10-0.20": 7,
+      "0.20-0.30": 12,
+      "0.90-1.00": 1,
+      "0.60-0.70": 2
+    },
+    "simultaneous_pairs_lt60s": 13,
+    "markets_with_both_sides": 8,
+    "total_markets": 35,
+    "big_trades_over_1k": [
+      {
+        "ts": 1776397216,
+        "price": 0.4907704461617854,
+        "size": 3024.12,
+        "usd": 1484.0,
+        "outcome": "Up",
+        "title": "Bitcoin Up or Down - April 16, 11:40PM-11:45PM ET"
+      },
+      {
+        "ts": 1776396540,
+        "price": 0.5373338035854506,
+        "size": 2179.02,
+        "usd": 1171.0,
+        "outcome": "Up",
+        "title": "Bitcoin Up or Down - April 16, 11:30PM-11:35PM ET"
+      },
+      {
+        "ts": 1776395374,
+        "price": 0.74,
+        "size": 49064.0,
+        "usd": 36307.0,
+        "outcome": "Up",
+        "title": "Bitcoin Up or Down - April 16, 11:05PM-11:10PM ET"
+      },
+      {
+        "ts": 1776394188,
+        "price": 0.74,
+        "size": 49064.0,
+        "usd": 36307.0,
+        "outcome": "Down",
+        "title": "Bitcoin Up or Down - April 16, 10:45PM-10:50PM ET"
+      },
+      {
+        "ts": 1776393856,
+        "price": 0.74,
+        "size": 28323.5,
+        "usd": 20959.0,
+        "outcome": "Down",
+        "title": "Bitcoin Up or Down - April 16, 10:40PM-10:45PM ET"
+      },
+      {
+        "ts": 1776393462,
+        "price": 0.74,
+        "size": 29438.4,
+        "usd": 21784.0,
+        "outcome": "Up",
+        "title": "Bitcoin Up or Down - April 16, 10:35PM-10:40PM ET"
+      },
+      {
+        "ts": 1776393192,
+        "price": 0.74,
+        "size": 27475.84,
+        "usd": 20332.0,
+        "outcome": "Up",
+        "title": "Bitcoin Up or Down - April 16, 10:30PM-10:35PM ET"
+      },
+      {
+        "ts": 1776392896,
+        "price": 0.74,
+        "size": 7599.33,
+        "usd": 5624.0,
+        "outcome": "Down",
+        "title": "Bitcoin Up or Down - April 16, 10:25PM-10:30PM ET"
+      },
+      {
+        "ts": 1776392886,
+        "price": 0.74,
+        "size": 19625.6,
+        "usd": 14523.0,
+        "outcome": "Down",
+        "title": "Bitcoin Up or Down - April 16, 10:25PM-10:30PM ET"
+      },
+      {
+        "ts": 1776392218,
+        "price": 0.74,
+        "size": 17663.04,
+        "usd": 13071.0,
+        "outcome": "Down",
+        "title": "Bitcoin Up or Down - April 16, 10:15PM-10:20PM ET"
+      }
+    ]
+  }
+}

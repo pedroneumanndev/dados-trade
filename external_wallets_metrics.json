@@ -1,0 +1,67 @@
+[
+  {
+    "wallet": "0x012bcb8547ad3571b7e55b36636701faf36eb91e",
+    "n_trades": 103,
+    "n_buys": 103,
+    "n_sells": 0,
+    "markets_unique": 35,
+    "t_min": 1776383886,
+    "t_max": 1776404604,
+    "buy_volume_usd": 228156.52366866492,
+    "avg_trade_usd": 2215.1118802783003,
+    "n_resolved_bets": 0,
+    "wins": 0,
+    "losses": 0,
+    "hit_rate": 0.0,
+    "pnl_usd": 0.0,
+    "pnl_pct": 0.0,
+    "category": "retail+",
+    "slices": {
+      "btc": 228156.52366866492
+    }
+  },
+  {
+    "wallet": "0x6fdc687773d4ba8753ea406f4eb2a403051a953f",
+    "n_trades": 3500,
+    "n_buys": 3500,
+    "n_sells": 0,
+    "markets_unique": 1063,
+    "t_min": 1776391668,
+    "t_max": 1776640994,
+    "buy_volume_usd": 101821.73674247418,
+    "avg_trade_usd": 29.091924783564142,
+    "n_resolved_bets": 145,
+    "wins": 79,
+    "losses": 66,
+    "hit_rate": 54.48275862068965,
+    "pnl_usd": 779.051296113425,
+    "pnl_pct": 0.7651129523392322,
+    "category": "retail+",
+    "slices": {
+      "btc": 86623.46095956553,
+      "outro": 15198.275782908755
+    }
+  },
+  {
+    "wallet": "0xb1f8aa72eeee3316b39716d2d0ae3fdc13aa2734",
+    "n_trades": 1274,
+    "n_buys": 1258,
+    "n_sells": 16,
+    "markets_unique": 351,
+    "t_min": 1771572088,
+    "t_max": 1776619894,
+    "buy_volume_usd": 103014.2490651106,
+    "avg_trade_usd": 81.76887974498467,
+    "n_resolved_bets": 6,
+    "wins": 6,
+    "losses": 0,
+    "hit_rate": 100.0,
+    "pnl_usd": 115.30801113741211,
+    "pnl_pct": 0.11193404037195978,
+    "category": "retail+",
+    "slices": {
+      "weather": 101515.7490651106,
+      "political": 1498.5
+    }
+  }
+]
